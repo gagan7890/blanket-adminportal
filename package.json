@@ -1,0 +1,20 @@
+{
+  "name": "blanket-admin",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "qa": "npx playwright test --project=chromium --headed",
+    "production": "npx playwright test --project=production --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^24.0.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0"
+  }
+}

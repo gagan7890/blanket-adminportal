@@ -1,0 +1,27 @@
+{   
+    "testData" : 
+    {
+        "adminuser" : "gagandeep.singla+admin@trantorinc.com",
+        "adminpass" : "Test@123",
+        "superpartner" : "gagandeep.singla+testsp@trantorinc.com", 
+        "superpartnerpass" : "0F&$PWZ!y7", 
+        "subpartner" : "gagandeep.singla+testsub@trantorinc.com",
+        "subpartnerpass" : "Zshm%iO6P4",
+        "unlicensedSuperPartner" : "gagandeep.singla+testunsp@trantorinc.com",
+        "unlicensedPass" : "dV!k8zC5k#",
+        "unlicensedSubPartner" : "gagandeep.singla+testunsub@trantorinc.com",
+        "unlicensedSubPass" : "a)y&2Xr$5W",
+        "invalidpass" : "123456",
+        "getUserEmailLocator" : ".row.activeUser .col",
+        "Web_App_URL" : "https://staging.blanket.com/pages/login",
+        "emailLocator" : "[name='email']",
+        "passwordLocator": "[name='password']",
+        "loginBtnLocator" : ".login-btn",
+        "webUsername" : "gagandeep.singla+sqlqa_nouse@trantorinc.com",
+        "webPassword" : "Test@123",
+        "FirstName" : "Test",
+        "LastName" : "Auto user",
+        "Phone" : "2222222222"
+    }
+} 
+
